@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xcworkspace
+.build/
+
+# Package managers
+Pods/
+Carthage/Build/
+
+# Env / secrets
+.env
+.env.*
+GoogleService-Info.plist
+
+# Unused / heavy files
+archive/BackUp*.zip
+archive/frontend-alt/
