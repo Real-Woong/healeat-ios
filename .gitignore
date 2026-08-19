@@ -26,5 +26,5 @@ GoogleService-Info.plist
 archive/BackUp*.zip
 archive/frontend-alt/
 
-# 프로젝트 상태 관리 파일 (MANAGER/collect.sh 가 수집. 로컬 전용)
+# 프로젝트 상태 관리 파일 (로컬 전용)
 _STATUS.md
